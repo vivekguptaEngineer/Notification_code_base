@@ -18,7 +18,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.app.TaskStackBuilder
 
-class Seond_page : AppCompatActivity() {
+class MainActivity : AppCompatActivity() {
 
     val CHANNEL_ID = "channelId"
     val CHANNEL_NAME = "channelName"
